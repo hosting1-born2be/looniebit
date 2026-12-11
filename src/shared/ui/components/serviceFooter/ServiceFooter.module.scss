@@ -1,0 +1,154 @@
+@use "../../../../shared/lib/styles/mixin" as *;
+
+.serviceFooter {
+  padding: rem(40) rem(64) rem(32) rem(64);
+  background: #101010;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: rem(32);
+  margin-bottom: rem(28);
+  padding-bottom: rem(28);
+  border-bottom: 1px solid #242424;
+}
+
+.logo {
+  flex: none;
+  display: block;
+}
+
+.details {
+  display: flex;
+  align-items: center;
+  gap: rem(8);
+}
+
+.company {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: rem(14);
+  padding: rem(16) rem(20) rem(16) rem(16);
+  border-radius: rem(12);
+  border: 1px solid #242424;
+  background: #161616;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: rem(40);
+  height: rem(40);
+  border-radius: rem(100);
+  border: 1px solid rgba(114, 255, 178, 0.25);
+  background: rgba(114, 255, 178, 0.08);
+}
+
+.companyName {
+  margin-bottom: rem(4);
+  color: #fff;
+  font-size: rem(14);
+  font-weight: 500;
+  line-height: rem(20);
+}
+
+.companyAddress {
+  color: #b7b7b7;
+  font-size: rem(14);
+  font-weight: 400;
+  line-height: rem(20);
+}
+
+.ids {
+  display: grid;
+  gap: rem(8);
+}
+
+// Border/background/radius taken from the screenshot (not in the spec): same tones as the card.
+.id {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: rem(8);
+  padding: rem(8) rem(14);
+  border-radius: rem(100);
+  border: 1px solid #242424;
+  background: #161616;
+}
+
+.idLabel {
+  color: #6b6b6b;
+  font-size: rem(12);
+  font-weight: 500;
+  line-height: rem(16);
+  letter-spacing: 0.72px;
+}
+
+.idValue {
+  color: #fff;
+  font-size: rem(14);
+  font-weight: 500;
+  line-height: rem(16);
+}
+
+.copyright {
+  color: #6b6b6b;
+  font-size: rem(14);
+  font-weight: 400;
+  line-height: rem(20);
+}
+
+// Line break used only in the stacked (≤1024) layout.
+.mobileBreak {
+  display: none;
+}
+
+@include for-laptop {
+  .serviceFooter {
+    padding: rem(40) rem(16) rem(32) rem(16);
+  }
+
+  .top {
+    flex-direction: column;
+    gap: rem(24);
+    margin-bottom: rem(24);
+    padding-bottom: rem(24);
+  }
+
+  .details {
+    flex-direction: column;
+    gap: rem(8);
+    width: 100%;
+  }
+
+  .company {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    width: 100%;
+    padding: rem(20);
+    text-align: center;
+  }
+
+  .icon {
+    margin-bottom: rem(12);
+  }
+
+  .mobileBreak {
+    display: inline;
+  }
+
+  .ids {
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+  }
+
+  .copyright {
+    text-align: center;
+  }
+}
