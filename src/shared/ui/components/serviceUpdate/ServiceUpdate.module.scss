@@ -7,10 +7,9 @@
   align-items: center;
   justify-content: center;
   gap: rem(24);
-  min-height: 100vh;
-  min-height: 100dvh;
+  flex: 1 0 auto;
   width: 100%;
-  padding: rem(165);
+  padding: rem(80) rem(165);
   overflow: hidden;
   background: #101010;
 
@@ -176,4 +175,20 @@
   @include for-tablet-landscape {
     font-size: rem(28);
   }
+}
+
+// Pinned to the bottom of the section; the section's bottom padding
+// (80 / 120 / 64px) keeps it clear of the centred content.
+.copyright {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: rem(32);
+  z-index: 1;
+  padding: 0 rem(16);
+  color: #fff;
+  text-align: center;
+  font-size: rem(14);
+  font-weight: 400;
+  line-height: rem(20);
 }
