@@ -1,7 +1,8 @@
 @use "../../../../shared/lib/styles/mixin" as *;
 
-.serviceFooter {
-  padding: rem(40) rem(64) rem(32) rem(64);
+.serviceHeader {
+  padding: rem(20) rem(64);
+  border-bottom: 1px solid #242424;
   background: #101010;
 }
 
@@ -10,9 +11,6 @@
   align-items: center;
   justify-content: space-between;
   gap: rem(32);
-  margin-bottom: rem(28);
-  padding-bottom: rem(28);
-  border-bottom: 1px solid #242424;
 }
 
 .logo {
@@ -95,28 +93,19 @@
   line-height: rem(16);
 }
 
-.copyright {
-  color: #6b6b6b;
-  font-size: rem(14);
-  font-weight: 400;
-  line-height: rem(20);
-}
-
 // Line break used only in the stacked (≤1024) layout.
 .mobileBreak {
   display: none;
 }
 
 @include for-laptop {
-  .serviceFooter {
-    padding: rem(40) rem(16) rem(32) rem(16);
+  .serviceHeader {
+    padding: rem(24) rem(16);
   }
 
   .top {
     flex-direction: column;
     gap: rem(24);
-    margin-bottom: rem(24);
-    padding-bottom: rem(24);
   }
 
   .details {
@@ -146,9 +135,5 @@
   .ids {
     grid-template-columns: 1fr 1fr;
     width: 100%;
-  }
-
-  .copyright {
-    text-align: center;
   }
 }

@@ -269,3 +269,10 @@ body {
   list-style-type: none!important;
   margin-top: 16px;
 }
+// Maintenance page: header + ServiceUpdate share one screen, no scroll on desktop.
+.maintenance-screen {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}

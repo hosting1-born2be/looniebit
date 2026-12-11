@@ -34,6 +34,8 @@ export default function ServiceUpdate() {
 
         <p className={styles.outro}>Thank you for being part of our journey.</p>
       </div>
+
+      <p className={styles.copyright}>© 2026 Looniebit.</p>
     </section>
   );
 }

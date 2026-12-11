@@ -1,11 +1,11 @@
 import Image from 'next/image';
 
-import styles from './ServiceFooter.module.scss';
+import styles from './ServiceHeader.module.scss';
 
-// Company details shown under the maintenance placeholder (ServiceUpdate).
-export default function ServiceFooter() {
+// Company details shown above the maintenance placeholder (ServiceUpdate).
+export default function ServiceHeader() {
   return (
-    <footer className={styles.serviceFooter}>
+    <header className={styles.serviceHeader}>
       <div className={styles.top}>
         <Image
           className={styles.logo}
@@ -44,8 +44,6 @@ export default function ServiceFooter() {
           </div>
         </div>
       </div>
-
-      <p className={styles.copyright}>© 2026 Looniebit.</p>
-    </footer>
+    </header>
   );
 }
