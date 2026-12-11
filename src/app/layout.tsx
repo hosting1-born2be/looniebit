@@ -5,6 +5,7 @@ import { GoogleAnalytics } from '@next/third-parties/google';
 import { CriticalAlert } from '@/shared/ui/components/criticalAlert/CriticalAlert';
 import Footer from '@/shared/ui/components/footer/Footer';
 import Header from '@/shared/ui/components/header/Header';
+import ServiceFooter from '@/shared/ui/components/serviceFooter/ServiceFooter';
 import ServiceUpdate from '@/shared/ui/components/serviceUpdate/ServiceUpdate';
 
 import '@/shared/lib/styles/base.scss';
@@ -43,7 +44,10 @@ export default function RootLayout({
       <GoogleAnalytics gaId="G-XM5ZSK54ZR" />
       <body className={`${roboto.variable}`}>
         {MAINTENANCE_MODE ? (
-          <ServiceUpdate />
+          <>
+            <ServiceUpdate />
+            <ServiceFooter />
+          </>
         ) : (
           <>
             <CriticalAlert />
